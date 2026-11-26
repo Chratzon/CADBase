@@ -30,6 +30,12 @@ Systeme nach Knauf-Detailblättern:
 Massenermittlung (CSV oder Tabelle in der Zeichnung), Wandansicht mit Plattenteilung, 3D. Ein/Aus im Datei-Menü.
 Werte vor Bestellung mit dem aktuellen Detailblatt prüfen.
 
+## Fliesenspiegel
+- Werkzeug **Fliesenspiegel** (Taste **F**): in eine geschlossene Fläche klicken (Raum, Wandansicht, Rechteck – Aussparungen wie Fenster/Säulen werden erkannt) oder Umriss zeichnen.
+- Fliesenformat (Liste oder frei), Fugenbreite, Fliesendicke, **Verband**: Kreuzfuge, ½-, ⅓-, ¼-Verband, diagonal, Fischgrät; **liegend/stehend**, Verlegerichtung, Ausgangspunkt (Ecke, Fliese mittig, Fuge mittig) und Versatz.
+- **Optimieren** sucht den Ausgangspunkt mit den wenigsten schmalen Zuschnitten (rot markiert, < ¼ Fliesenbreite bzw. 50 mm); Zuschnitte orange.
+- **Massenauszug**: Fläche, ganze Fliesen, Zuschnitte, Bedarf, Bestellmenge mit Zuschlag (10 % / 15 % diagonal & Fischgrät), Pakete, Fugenmörtel nach Formel (a+b)/(a·b) × Fugenbreite × Fugentiefe × 1,6, Kleber (Richtwert je Zahnung), Silikon, Fugenkreuze, optional Sockel – als CSV oder Tabelle in der Zeichnung.
+
 ## PDF-Pläne als Unterlage (Aufmaß)
 
 **Datei → PDF-Plan / Bild als Unterlage** (oder Datei ins Zeichenfenster ziehen): Seite wählen, Planmaßstab angeben,
